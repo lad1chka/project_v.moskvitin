@@ -50,11 +50,6 @@ logs/
 *.pt
 *.pth
 
-data/*.parquet
-data/*.csv
-data/*.snappy
-!data/.gitkeep
-
 *.pid
 
 .DS_Store
