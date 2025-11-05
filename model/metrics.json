@@ -1,0 +1,11 @@
+{
+  "timestamp": "2025-11-05T18:10:30.591056",
+  "train_samples": 89124,
+  "val_samples": 22281,
+  "test_samples": 37136,
+  "n_classes": 207,
+  "cv_accuracy_mean": 0.8061307840761186,
+  "cv_accuracy_std": 0.004646876105647522,
+  "val_accuracy": 0.8058435438265787,
+  "val_f1": 0.8557667548223579
+}
